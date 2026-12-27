@@ -1,0 +1,22 @@
+# Only reviewable source formats belong in the repository.
+# This also excludes local game data, archives, media, builds, keys and saves.
+*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/Makefile
+!/requirements.txt
+!/*.md
+!/*.py
+!/*.cmd
+!/source/
+!/source/*.c
+!/source/*.h
+!/tools/
+!/tools/*.py
+!/tests/
+!/tests/*.c
+!/tests/*.h
+!/tests/*.sh
+!/docs/
+!/docs/*.md

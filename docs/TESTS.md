@@ -90,4 +90,4 @@ La vitesse simulée ne mesure pas la cadence réelle d’une DS Lite. Pour valid
 
 ## Avant de proposer une modification
 
-Consulter `git diff --cached --stat`. Conserver hors du dépôt les médias, les ROM, les fichiers extraits, les sauvegardes, les rapports locaux et les captures. Pour une nouvelle commande ou une correction de gameplay, ajouter un essai reproductible au script correspondant.
+Consulter `git diff --cached --stat`. Conserver hors du dépôt les médias, les ROM, les fichiers extraits, les sauvegardes, les rapports locaux et les captures réalisées avec les données du CD. Les images de `docs/captures` montrent uniquement la version de démonstration, lancée sans données importées ni sauvegarde personnelle. Pour une nouvelle commande ou une correction de gameplay, ajouter un essai reproductible au script correspondant.

@@ -2,9 +2,35 @@
 
 [Français](../README.md) · [Development and tests](TESTS.md) · [Companion project](https://github.com/vp-fraps/aoe2-ds-homebrew)
 
-A fan-made real-time strategy game for Nintendo DS and DS Lite. The interface and unit voices use the French edition. The Windows launcher runs the same homebrew ROM in melonDS.
+A fan-made real-time strategy game for Nintendo DS and DS Lite. Build a village, train an army and play against the computer or a friend in a local duel.
 
-**Bring your own compatible French copy of Age of Empires Gold Edition.** The repository contains source code and tests only. No commercial data, original installer, game download or compiled ROM is supplied.
+| Choose a mode | Bronze Age village | Attack the red Town Center |
+|:---:|:---:|:---:|
+| ![Pyramids at sunset above the game mode menu](captures/menu.png) | ![Resources and minimap above five selected soldiers in the village](captures/village.png) | ![Seven blue soldiers attacking the red village near the bridge](captures/assaut.png) |
+
+*These melonDS screenshots show the built-in demo graphics. Importing your French CD adds the original graphics and French unit voices.*
+
+<details>
+<summary><strong>View the stylus controls and world map</strong></summary>
+
+| Press **L** to build | Press **A** to train | Hold **Y** for the map |
+|:---:|:---:|:---:|
+| ![Touch menu showing building costs, including a granary and a storage pit](captures/construction.png) | ![Town Center selected with two villagers in the training queue](captures/formation.png) | ![World map showing both settlements on opposite sides of the river](captures/carte.png) |
+
+Tap to select a unit. Hold **L** and tap a target to give an order. Use the same gesture on the world map to send troops across the map without moving the camera.
+
+</details>
+
+<details>
+<summary><strong>View the Windows player</strong></summary>
+
+The Windows launcher runs the same ROM in melonDS. The buttons on the right change with your selection. Here the Town Center is training a villager. Right-click a tree to send the new villager straight to work.
+
+![Windows launcher showing the two DS screens on the left and Town Center controls on the right](captures/windows.png)
+
+</details>
+
+**Bring your own compatible French copy of Age of Empires Gold Edition.** No commercial data, original installer, game download or compiled ROM is supplied.
 
 ## Getting started
 

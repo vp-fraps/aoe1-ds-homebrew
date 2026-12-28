@@ -1,5 +1,4 @@
-# Only reviewable source formats belong in the repository.
-# This also excludes local game data, archives, media, builds, keys and saves.
+# Keep local game data, archives, builds, keys and saves out of the repository.
 *
 !/.gitignore
 !/.gitattributes
@@ -20,3 +19,13 @@
 !/tests/*.sh
 !/docs/
 !/docs/*.md
+
+# Only reviewed screenshots of the built-in demo graphics belong here.
+!/docs/captures/
+!/docs/captures/assaut.png
+!/docs/captures/carte.png
+!/docs/captures/construction.png
+!/docs/captures/formation.png
+!/docs/captures/menu.png
+!/docs/captures/village.png
+!/docs/captures/windows.png

@@ -2,9 +2,33 @@
 
 [English guide](docs/ENGLISH.md) · [Commandes et progression](docs/JOUER.md) · [Tests et développement](docs/TESTS.md) · [L’autre jeu](https://github.com/vp-fraps/aoe2-ds-homebrew)
 
-On commence avec un forum, trois villageois et un éclaireur. La partie se joue au stylet sur l’écran du bas. L’écran du haut affiche la mini-carte, les ressources et les ordres disponibles. Maintenir **L** en touchant une cible donne l’équivalent du clic droit sur PC.
+Un jeu de stratégie en temps réel pour Nintendo DS et DS Lite, inspiré d’**Age of Empires Gold Edition**. Développez votre village, formez une armée et affrontez l’ordinateur ou un autre joueur en duel local.
 
-Ce projet amateur propose des escarmouches inspirées de **Age of Empires Gold Edition**. Le moteur est écrit en C pour Nintendo DS et DS Lite. Le lanceur Windows exécute la même ROM dans melonDS.
+| Choisir une partie | Village à l’âge du bronze | Attaquer le forum rouge |
+|:---:|:---:|:---:|
+| ![Menu de bataille, de village libre et de conquête sous les pyramides au coucher du soleil](docs/captures/menu.png) | ![Mini-carte et ressources en haut, cinq soldats sélectionnés dans le village en bas](docs/captures/village.png) | ![Sept soldats bleus à l’assaut du village rouge près du pont](docs/captures/assaut.png) |
+
+*Ces captures de melonDS montrent les graphismes de démonstration du projet. L’import de votre CD ajoute les graphismes et les voix du jeu d’origine.*
+
+<details>
+<summary><strong>Voir les commandes au stylet et la carte du monde</strong></summary>
+
+| Construire avec **L** | Former avec **A** | Maintenir **Y** pour la carte |
+|:---:|:---:|:---:|
+| ![Menu tactile des bâtiments et de leurs coûts, dont le grenier et le puits de stockage](docs/captures/construction.png) | ![Forum sélectionné avec deux villageois en attente de formation](docs/captures/formation.png) | ![Carte du monde avec les deux camps de part et d’autre de la rivière](docs/captures/carte.png) |
+
+Touchez une unité pour la sélectionner. Maintenez **L** et touchez une cible pour donner un ordre. Sur la grande carte, ce même geste permet d’envoyer un groupe au loin sans déplacer la caméra.
+
+</details>
+
+<details>
+<summary><strong>Voir la fenêtre de jeu sur Windows</strong></summary>
+
+Le lanceur exécute la même ROM dans melonDS. Les boutons à droite changent selon la sélection. Ici, le forum forme un villageois. Un clic droit sur un arbre enverra la recrue y couper du bois dès sa sortie.
+
+![Fenêtre Windows avec les deux écrans de la DS à gauche et les commandes du forum à droite](docs/captures/windows.png)
+
+</details>
 
 **Il faut fournir sa propre copie de l’édition française compatible.** Ce dépôt ne contient aucun jeu commercial, média extrait, installateur d’origine, lien de téléchargement du jeu ou ROM compilée. La conversion s’effectue localement et ne lance aucun exécutable du CD.
 
@@ -53,6 +77,8 @@ La version publiée a été testée dans melonDS. La fluidité, la lecture depui
 
 ## Reprendre le projet
 
+Le moteur est écrit en C avec BlocksDS. Le [guide de développement](docs/TESTS.md) explique comment le compiler et le tester sans CD.
+
 Le code est disponible sous [GNU GPL version 3](LICENSE), identifiant `GPL-3.0-only`. Ce projet indépendant n’est pas affilié aux éditeurs du jeu. La licence du dépôt couvre son code et ses créations originales. Les fichiers commerciaux et les données extraites restent exclus.
 
-Les contributions sont bienvenues. Pour signaler un problème, indiquer le matériel ou l’émulateur, le numéro de carte, le mode de jeu et les étapes pour reproduire le problème. Garder les fichiers du CD, les sauvegardes, les captures du jeu et les données converties sur son propre appareil.
+Les contributions sont bienvenues. Pour signaler un problème, indiquer le matériel ou l’émulateur, le numéro de carte, le mode de jeu et les étapes pour reproduire le problème. Garder les fichiers du CD, les sauvegardes, les captures réalisées avec les données du CD et les fichiers convertis sur son propre appareil.
